@@ -52,7 +52,7 @@ body {
     radial-gradient(circle at 85% 6%, rgba(49, 87, 213, 0.1), transparent 26rem),
     var(--background);
   font-family: "Nebula Sans", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 1rem;
+  font-size: 1.0625rem;
   line-height: 1.65;
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
@@ -185,9 +185,9 @@ h3 {
 h1 {
   max-width: 15ch;
   margin-bottom: 1.35rem;
-  font-size: clamp(2.9rem, 4.8vw, 4.2rem);
+  font-size: clamp(2.9rem, 4.6vw, 4rem);
   font-weight: 700;
-  line-height: 0.98;
+  line-height: 1.04;
   letter-spacing: -0.035em;
 }
 
@@ -204,6 +204,7 @@ h2 {
 
 h3 {
   font-size: 1.15rem;
+  line-height: 1.25;
 }
 
 .hero-intro {
@@ -322,10 +323,10 @@ h3 {
 
 .section {
   display: grid;
-  grid-template-columns: minmax(21rem, 0.9fr) minmax(0, 1.25fr);
+  grid-template-columns: minmax(19rem, 0.75fr) minmax(0, 1.4fr);
   gap: clamp(2.5rem, 5vw, 4rem);
-  padding-top: clamp(3.5rem, 6vw, 5rem);
-  padding-bottom: clamp(3.5rem, 6vw, 5rem);
+  padding-top: clamp(3.25rem, 5.5vw, 4.5rem);
+  padding-bottom: clamp(3.25rem, 5.5vw, 4.5rem);
   border-top: 1px solid var(--line);
   scroll-margin-top: 5rem;
 }
@@ -346,7 +347,7 @@ h3 {
 
 .research-grid article {
   display: grid;
-  grid-template-columns: 3.2rem minmax(9rem, 0.55fr) minmax(0, 1fr);
+  grid-template-columns: 2.5rem minmax(9rem, 0.55fr) minmax(0, 1fr);
   align-items: baseline;
   gap: 1.2rem;
   padding: 1.15rem 0;
@@ -361,7 +362,7 @@ h3 {
 .publication-year,
 .publication-venue {
   color: var(--accent);
-  font-size: 0.73rem;
+  font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -430,7 +431,7 @@ h3 {
 .publication-authors {
   margin: 0;
   color: var(--muted);
-  font-size: 0.92rem;
+  font-size: 0.97rem;
 }
 
 .publication-authors strong {
@@ -450,7 +451,7 @@ h3 {
   border: 1px solid var(--line);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.58);
-  font-size: 0.76rem;
+  font-size: 0.81rem;
   font-weight: 700;
   text-decoration: none;
 }
@@ -493,6 +494,10 @@ h3 {
   .hero {
     grid-template-columns: minmax(0, 1fr) minmax(15rem, 0.55fr);
     gap: 3rem;
+  }
+
+  .portrait-wrap {
+    margin-right: 1.5rem;
   }
 
   .section {
