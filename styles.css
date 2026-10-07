@@ -358,6 +358,11 @@ h3 {
   padding-top: 0;
 }
 
+.research-grid article:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
 .card-number,
 .publication-year,
 .publication-venue {
@@ -416,6 +421,10 @@ h3 {
   gap: 1.5rem;
   padding: 1.55rem 0;
   border-bottom: 1px solid var(--line);
+}
+
+.publication:last-child {
+  border-bottom: 0;
 }
 
 .publication-venue {
@@ -559,6 +568,7 @@ h3 {
 
   .research-grid article {
     grid-template-columns: 2.5rem minmax(0, 1fr);
+    gap: 0.4rem 1.2rem;
   }
 
   .research-grid p {
