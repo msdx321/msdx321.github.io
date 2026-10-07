@@ -471,6 +471,16 @@ h3 {
   background: var(--surface-soft);
 }
 
+.publication-status {
+  padding: 0.4rem 0.65rem;
+  color: var(--muted);
+  border: 1px dashed var(--line);
+  border-radius: 999px;
+  font-size: 0.81rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
 .site-footer {
   border-top: 1px solid var(--line);
 }
@@ -588,6 +598,10 @@ h3 {
     grid-template-columns: 1fr;
     gap: 0.8rem;
     padding: 1.3rem 0;
+  }
+
+  .publication-year:empty {
+    display: none;
   }
 
   .publication-links {
