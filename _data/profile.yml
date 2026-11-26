@@ -1,0 +1,56 @@
+name: Bite Ye
+first_name: Bite
+last_name: Ye
+pronunciation:
+  first_name: /ˈbiː.tə/
+  last_name: /jɛ⁵¹/
+
+role: PhD Student
+affiliation: MPI-SWS
+affiliation_name: Max Planck Institute for Software Systems
+affiliation_url: https://www.mpi-sws.org/
+location: Kaiserslautern, Germany
+email: biteye@mpi-sws.org
+github: msdx321
+scholar: https://scholar.google.com/citations?user=ojhhoaIAAAAJ&hl=en
+
+photo:
+  src: /images/bite-ye.jpeg
+  width: 1470
+  height: 2138
+
+hero:
+  eyebrow: Real-time and embedded systems
+  title: Making complex systems predictable
+  # Follows "I am Bite (/ˈbiː.tə/) Ye (/jɛ⁵¹/)." Markdown links are allowed.
+  intro: >-
+    You can call me Bite, though I don’t bite.
+    I am a PhD student at [MPI-SWS](https://www.mpi-sws.org/) advised by
+    [Björn B. Brandenburg](https://people.mpi-sws.org/~bbb/).
+    I study how Linux systems can deliver reliable performance for
+    time-critical workloads.
+
+about:
+  eyebrow: About
+  title: Research in real systems
+  # Markdown. Separate paragraphs with a blank line.
+  body: |
+    My work sits at the intersection of operating systems, real-time
+    computing, and performance analysis. I am interested in extracting
+    useful models from complex software and using them to make timing
+    behavior easier to understand and control.
+
+    Before joining MPI-SWS, I earned my bachelor's and master's degrees
+    from [George Washington University](https://www.gwu.edu/), where I
+    worked with [Gabriel Parmer](https://www2.seas.gwu.edu/~gparmer/).
+    I also worked on platform performance at [XPeng](https://en.xiaopeng.com/).
+  highlights:
+    - label: Current
+      title: MPI-SWS
+      detail: PhD Student
+    - label: Industry
+      title: XPeng
+      detail: Platform Performance
+    - label: Education
+      title: GWU
+      detail: B.S. & M.S.

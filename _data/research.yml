@@ -1,0 +1,12 @@
+eyebrow: Research
+title: What I work on
+
+items:
+  - title: Real-time Linux
+    description: Execution models and system support for predictable, time-critical workloads.
+
+  - title: Model inference
+    description: Framework-agnostic techniques that recover structure from complex task behavior.
+
+  - title: Systems performance
+    description: Low-level measurement and analysis across the Linux kernel, eBPF, and embedded platforms.

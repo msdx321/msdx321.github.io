@@ -1,0 +1,52 @@
+eyebrow: Publications
+title: What I wrote
+
+# Newest first. To add a paper, copy a block and edit it.
+#   venue:   shown with the year, e.g. "IEEE RTSS" + 2026
+#   authors: your name is highlighted automatically
+#   status:  optional, e.g. "To appear"
+#   pdf / ieee / scholar: optional links; leave out the ones you don't have
+papers:
+  - title: "From Estimates to Guarantees: Verified Exceedance Analysis on Commodity Hardware"
+    authors: "Kimaya Bedarkar, Bite Ye, Deepak Garg, Derek Dreyer, and Björn B. Brandenburg"
+    venue: IEEE RTSS
+    year: 2026
+    status: To appear
+
+  - title: "CABS: Bounding the Consecutive Deadline-Failure Probability of Periodic Tasks via Backlog Sampling"
+    authors: "Oleksandr Marmaliuk, Mario Günzel, Bite Ye, Filip Marković, and Björn B. Brandenburg"
+    venue: IEEE RTSS
+    year: 2026
+    status: To appear
+
+  - title: "Framework-Agnostic Model Inference for Intra-Thread Real-Time Tasks"
+    authors: "Bite Ye, Filip Marković, and Björn B. Brandenburg"
+    venue: IEEE RTAS
+    year: 2026
+    pdf: https://people.mpi-sws.org/~bbb/papers/pdf/rtas26.pdf
+    ieee: https://ieeexplore.ieee.org/abstract/document/11558403/
+    scholar: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ojhhoaIAAAAJ&citation_for_view=ojhhoaIAAAAJ:9yKSN-GCB0IC
+
+  - title: "LiME: The Linux Real-Time Task Model Extractor"
+    authors: "Björn B. Brandenburg, Cédric Courtaud, Filip Marković, and Bite Ye"
+    venue: IEEE RTAS
+    year: 2025
+    pdf: https://eprints.soton.ac.uk/503340/1/rtas25-lime.pdf
+    ieee: https://ieeexplore.ieee.org/abstract/document/11018788/
+    scholar: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ojhhoaIAAAAJ&citation_for_view=ojhhoaIAAAAJ:d1gkVwhDpl0C
+
+  - title: "Edge-RT: OS Support for Controlled Latency in the Multi-Tenant, Real-Time Edge"
+    authors: "Wenyuan Shao, Bite Ye, Huachuan Wang, Gabriel Parmer, and Yuxin Ren"
+    venue: IEEE RTSS
+    year: 2022
+    pdf: https://par.nsf.gov/servlets/purl/10398133
+    ieee: https://ieeexplore.ieee.org/abstract/document/9984787/
+    scholar: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ojhhoaIAAAAJ&citation_for_view=ojhhoaIAAAAJ:u-x6o8ySG0sC
+
+  - title: "Practical Principle of Least Privilege for Secure Embedded Systems"
+    authors: "Samuel Jero, Juliana Furgala, Runyu Pan, Phani Kishore Gadepalli, Alexandra Clifford, Bite Ye, Roger Khazan, Bryan C. Ward, Gabriel Parmer, and Richard Skowyra"
+    venue: IEEE RTAS
+    year: 2021
+    pdf: https://par.nsf.gov/servlets/purl/10300723
+    ieee: https://ieeexplore.ieee.org/abstract/document/9470433/
+    scholar: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ojhhoaIAAAAJ&citation_for_view=ojhhoaIAAAAJ:u5HHmVD_uO8C
