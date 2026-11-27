@@ -11,7 +11,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f7f8fc">
+    <meta name="theme-color" content="#f4f7fa">
     <meta name="description" content="{{ site.description | escape }}">
     <link rel="canonical" href="{{ site.url }}/">
     <link rel="icon" href="/images/favicon.ico" sizes="any">
@@ -53,10 +53,8 @@
     <div class="page-shell" id="top">
       <aside class="profile-rail" aria-label="Profile">
         <div class="profile-header">
-          <figure class="portrait-card">
-            <div class="portrait-frame">
-              <img class="portrait" src="{{ profile.photo.src }}" width="{{ profile.photo.width }}" height="{{ profile.photo.height }}" alt="Portrait of {{ profile.name | escape }}" fetchpriority="high">
-            </div>
+          <figure class="portrait-frame">
+            <img class="portrait" src="{{ profile.photo.src }}" width="{{ profile.photo.width }}" height="{{ profile.photo.height }}" alt="Portrait of {{ profile.name | escape }}" fetchpriority="high">
           </figure>
           <div class="profile-identity">
             <p class="profile-name">{{ profile.name | escape }}</p>
@@ -91,11 +89,9 @@
 
       <main class="content-column" id="main">
         <section class="hero" aria-labelledby="hero-title">
-          <p class="eyebrow eyebrow-pill">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            {{ profile.hero.eyebrow | escape }}
-          </p>
+          <p class="hero-kicker">{{ profile.hero.eyebrow | escape }}</p>
           <h1 id="hero-title">{{ profile.hero.title | escape }}</h1>
+          {% include schedule.html %}
           <p class="hero-intro">
             I am <strong>{{ profile.first_name }}</strong> <span class="phonetic">({{ profile.pronunciation.first_name }})</span> <strong>{{ profile.last_name }}</strong> <span class="phonetic">({{ profile.pronunciation.last_name }})</span>.
             {{ profile.hero.intro | markdownify | remove: "<p>" | remove: "</p>" | strip }}
@@ -113,7 +109,6 @@
 
         <section class="section" id="about" aria-labelledby="about-title">
           <div class="section-header">
-            <p class="eyebrow">{{ profile.about.eyebrow | escape }}</p>
             <h2 id="about-title">{{ profile.about.title | escape }}</h2>
           </div>
           <div class="about-copy">
@@ -121,7 +116,7 @@
           </div>
           <dl class="bio-highlights" aria-label="Background highlights">
             {%- for item in profile.about.highlights %}
-            <div class="card">
+            <div>
               <dt>{{ item.label | escape }}</dt>
               <dd><strong>{{ item.title | escape }}</strong><span>{{ item.detail | escape }}</span></dd>
             </div>
@@ -131,13 +126,11 @@
 
         <section class="section" id="research" aria-labelledby="research-title">
           <div class="section-header">
-            <p class="eyebrow">{{ research.eyebrow | escape }}</p>
             <h2 id="research-title">{{ research.title | escape }}</h2>
           </div>
           <div class="pillar-grid">
             {%- for item in research.items %}
-            <article class="card pillar-card">
-              <span class="tag card-number">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+            <article class="pillar-card">
               <h3>{{ item.title | escape }}</h3>
               <p>{{ item.description | escape }}</p>
             </article>
@@ -147,19 +140,16 @@
 
         <section class="section" id="tools" aria-labelledby="tools-title">
           <div class="section-header section-header-row">
-            <div>
-              <p class="eyebrow">{{ tools.eyebrow | escape }}</p>
-              <h2 id="tools-title">{{ tools.title | escape }}</h2>
-            </div>
+            <h2 id="tools-title">{{ tools.title | escape }}</h2>
             <a class="text-link" href="{{ tools.link.url }}">
               {{ tools.link.label | escape }} <span aria-hidden="true">↗</span>
             </a>
           </div>
           <div class="tools-grid">
             {%- for tool in tools.items %}
-            <a class="card tool-card" href="https://github.com/{{ tool.repo }}">
+            <a class="tool-card" href="https://github.com/{{ tool.repo }}">
               <div class="tool-card-top">
-                <span class="tag tool-tag">{{ tool.tag | escape }}</span>
+                <span class="tool-tag">{{ tool.tag | escape }}</span>
                 <span class="tool-arrow" aria-hidden="true">↗</span>
               </div>
               <h3>{{ tool.name | escape }}</h3>
@@ -175,16 +165,13 @@
 
         <section class="section" id="publications" aria-labelledby="publications-title">
           <div class="section-header section-header-row">
-            <div>
-              <p class="eyebrow">{{ publications.eyebrow | escape }}</p>
-              <h2 id="publications-title">{{ publications.title | escape }}</h2>
-            </div>
+            <h2 id="publications-title">{{ publications.title | escape }}</h2>
             <a class="text-link" href="{{ profile.scholar | escape }}">
               Full profile on Scholar <span aria-hidden="true">↗</span>
             </a>
           </div>
 
-          <div class="card publication-list">
+          <div class="publication-list">
             {%- assign previous_year = nil %}
             {%- for paper in publications.papers %}
             <article class="publication">
@@ -193,7 +180,7 @@
               {%- endif %}
               {%- assign previous_year = paper.year %}
               <div class="publication-body">
-                <span class="tag publication-venue">{{ paper.venue | escape }} {{ paper.year }}</span>
+                <span class="publication-venue">{{ paper.venue | escape }} {{ paper.year }}</span>
                 <h3>{{ paper.title | escape }}</h3>
                 <p class="publication-authors">{{ paper.authors | escape | replace: profile.name, highlighted_name }}</p>
               </div>
