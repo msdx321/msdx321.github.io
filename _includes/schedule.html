@@ -2,27 +2,37 @@
   <svg viewBox="0 0 680 84" role="img" aria-labelledby="schedule-title">
     <title id="schedule-title">Fixed-priority schedule of two periodic tasks: task 1 preempts task 2, and every job finishes before its deadline.</title>
     <defs>
-      <marker id="arrow-release" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-        <path d="M0 0 8 4 0 8z" fill="currentColor"/>
+      <marker id="arrow-release" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M0 0 8 4 0 8z" class="schedule-release-head"/>
       </marker>
-      <marker id="arrow-deadline" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <marker id="arrow-deadline" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
         <path d="M0 0 8 4 0 8z" class="schedule-deadline-head"/>
       </marker>
     </defs>
 
-    <text class="schedule-label" x="0" y="34">τ<tspan dy="3">1</tspan></text>
-    <text class="schedule-label" x="0" y="72">τ<tspan dy="3">2</tspan></text>
+    <g class="schedule-grid" aria-hidden="true">
+      <line x1="112" y1="8" x2="112" y2="78"/>
+      <line x1="192" y1="8" x2="192" y2="78"/>
+      <line x1="272" y1="8" x2="272" y2="78"/>
+      <line x1="352" y1="8" x2="352" y2="78"/>
+      <line x1="432" y1="8" x2="432" y2="78"/>
+      <line x1="512" y1="8" x2="512" y2="78"/>
+      <line x1="592" y1="8" x2="592" y2="78"/>
+    </g>
+
+    <text class="schedule-label" x="2" y="34">τ<tspan dy="3">1</tspan></text>
+    <text class="schedule-label" x="2" y="72">τ<tspan dy="3">2</tspan></text>
     <line class="schedule-lane" x1="32" y1="36" x2="672" y2="36"/>
     <line class="schedule-lane" x1="32" y1="74" x2="672" y2="74"/>
 
-    <rect class="schedule-job" x="32" y="25" width="48" height="11" style="--t: 0; --d: 48"/>
-    <rect class="schedule-job" x="192" y="25" width="40" height="11" style="--t: 160; --d: 40"/>
-    <rect class="schedule-job" x="352" y="25" width="52" height="11" style="--t: 320; --d: 52"/>
-    <rect class="schedule-job" x="512" y="25" width="44" height="11" style="--t: 480; --d: 44"/>
-    <rect class="schedule-job" x="80" y="63" width="112" height="11" style="--t: 48; --d: 112"/>
-    <rect class="schedule-job" x="232" y="63" width="8" height="11" style="--t: 200; --d: 8"/>
-    <rect class="schedule-job" x="404" y="63" width="108" height="11" style="--t: 372; --d: 108"/>
-    <rect class="schedule-job" x="556" y="63" width="12" height="11" style="--t: 524; --d: 12"/>
+    <rect class="schedule-job" x="32" y="24" width="48" height="12" style="--t: 0; --d: 48"/>
+    <rect class="schedule-job" x="192" y="24" width="40" height="12" style="--t: 160; --d: 40"/>
+    <rect class="schedule-job" x="352" y="24" width="52" height="12" style="--t: 320; --d: 52"/>
+    <rect class="schedule-job" x="512" y="24" width="44" height="12" style="--t: 480; --d: 44"/>
+    <rect class="schedule-job" x="80" y="62" width="112" height="12" style="--t: 48; --d: 112"/>
+    <rect class="schedule-job" x="232" y="62" width="8" height="12" style="--t: 200; --d: 8"/>
+    <rect class="schedule-job" x="404" y="62" width="108" height="12" style="--t: 372; --d: 108"/>
+    <rect class="schedule-job" x="556" y="62" width="12" height="12" style="--t: 524; --d: 12"/>
 
     <g class="schedule-release">
       <line x1="32" y1="36" x2="32" y2="12" marker-end="url(#arrow-release)"/>
