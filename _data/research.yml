@@ -2,11 +2,11 @@ eyebrow: Research
 title: What I work on
 
 items:
-  - title: Real-time Linux
-    description: Execution models and system support for predictable, time-critical workloads.
+  - title: Real-time systems
+    description: Linux kernel tracing, eBPF instrumentation, and OS support for predictable behavior across embedded and edge platforms.
 
   - title: Model inference
-    description: Framework-agnostic techniques that recover structure from complex task behavior.
+    description: Extracting arrival, execution, and structural task models directly from runtime traces of complex software.
 
-  - title: Systems performance
-    description: Low-level measurement and analysis across the Linux kernel, eBPF, and embedded platforms.
+  - title: Timing guarantees
+    description: Bounding tail timing and deadline-failure probabilities on commodity hardware through sampling and verified analysis.
