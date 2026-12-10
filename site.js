@@ -3,9 +3,37 @@ const navSections = navLinks
   .map((link) => document.querySelector(link.getAttribute("href")))
   .filter(Boolean);
 
-const setActiveSection = (id) => {
+let activeId;
+let preferredHash = location.hash;
+let wasAtBottom = false;
+
+const updateNavigation = () => {
+  const atBottom = window.scrollY > 0 &&
+    window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
+  if (wasAtBottom && !atBottom) preferredHash = "";
+  wasAtBottom = atBottom;
+
+  let id = null;
+  if (window.scrollY > 0) {
+    const scrollPadding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+    const inset = scrollPadding + parseFloat(getComputedStyle(navSections[0]).scrollMarginTop);
+    for (const section of navSections) {
+      if (section.getBoundingClientRect().top > inset + 1) break;
+      id = section.id;
+    }
+    if (atBottom) {
+      const target = navSections.find((section) => `#${section.id}` === preferredHash);
+      // Several anchors can share the same final scroll position on a tall screen.
+      id = target && target.getBoundingClientRect().top >= inset - 1
+        ? target.id
+        : navSections[navSections.length - 1].id;
+    }
+  }
+
+  if (id === activeId) return;
+  activeId = id;
   navLinks.forEach((link) => {
-    if (link.getAttribute("href") === `#${id}`) {
+    if (id && link.getAttribute("href") === `#${id}`) {
       link.setAttribute("aria-current", "true");
     } else {
       link.removeAttribute("aria-current");
@@ -13,16 +41,20 @@ const setActiveSection = (id) => {
   });
 };
 
-if ("IntersectionObserver" in window) {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      const visible = entries
-        .filter((entry) => entry.isIntersecting)
-        .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-      if (visible.length) setActiveSection(visible[0].target.id);
-    },
-    { rootMargin: "-12% 0px -65% 0px" }
-  );
-
-  navSections.forEach((section) => observer.observe(section));
+if (navSections.length) {
+  updateNavigation();
+  window.addEventListener("scroll", updateNavigation, { passive: true });
+  window.addEventListener("resize", updateNavigation);
+  window.addEventListener("hashchange", () => {
+    preferredHash = location.hash;
+    updateNavigation();
+  });
+  // Clicking the current fragment again does not trigger hashchange.
+  navLinks.forEach((link) => link.addEventListener("click", (event) => {
+    if (link.hash === location.hash && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+      preferredHash = link.hash;
+      updateNavigation();
+    }
+  }));
+  window.addEventListener("load", updateNavigation);
 }

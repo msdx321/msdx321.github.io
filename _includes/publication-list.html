@@ -1,0 +1,33 @@
+{%- capture highlighted_name %}<strong>{{ site.data.profile.name | escape }}</strong>{% endcapture -%}
+{%- assign paper_heading = include.heading | default: 'h3' -%}
+<div class="publication-list">
+  {%- assign previous_year = nil %}
+  {%- for paper in include.papers %}
+  <article class="publication"{% if include.year_anchors and paper.year != previous_year %} id="year-{{ paper.year | escape }}"{% endif %}>
+    {%- if paper.year != previous_year %}
+    <div class="publication-year">{{ paper.year }}</div>
+    {%- endif %}
+    {%- assign previous_year = paper.year %}
+    <div class="publication-body">
+      <span class="publication-venue">{{ paper.venue | escape }}
+        {%- if paper.status %} <span class="publication-status">· {{ paper.status | escape }}</span>{% endif -%}
+      </span>
+      <{{ paper_heading }}>{{ paper.title | escape }}</{{ paper_heading }}>
+      <p class="publication-authors">{{ paper.authors | escape | replace: site.data.profile.name, highlighted_name }}</p>
+    </div>
+    {%- if paper.pdf or paper.ieee or paper.scholar %}
+    <div class="publication-links" role="group" aria-label="Links for {{ paper.title | escape }}">
+      {%- if paper.pdf %}
+      <a class="link-pdf" href="{{ paper.pdf | escape }}">PDF</a>
+      {%- endif %}
+      {%- if paper.ieee %}
+      <a href="{{ paper.ieee | escape }}">IEEE</a>
+      {%- endif %}
+      {%- if paper.scholar %}
+      <a href="{{ paper.scholar | escape }}">Scholar</a>
+      {%- endif %}
+    </div>
+    {%- endif %}
+  </article>
+  {%- endfor %}
+</div>

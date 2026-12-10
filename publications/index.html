@@ -1,13 +1,32 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="refresh" content="0; url=/#publications">
-    <link rel="canonical" href="https://msdx321.github.io/#publications">
-    <title>Publications | Bite Ye</title>
+    <meta name="theme-color" content="#f4f8fc">
+    <link rel="canonical" href="{{ site.url }}/publications/">
+    <link rel="icon" href="/images/favicon.ico" sizes="any">
+    {% include styles.html %}
+    <title>Publications | {{ site.data.profile.name | escape }}</title>
   </head>
   <body>
-    <p><a href="/#publications">View Bite Ye's publications</a>.</p>
+    <main class="publication-archive" id="top">
+      <a class="text-link" href="/"><span aria-hidden="true">←</span> {{ site.data.profile.name | escape }}</a>
+      <header class="archive-header section-header-row">
+        <h1>{{ site.data.publications.title | escape }}</h1>
+        <a class="text-link" href="{{ site.data.profile.scholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a>
+      </header>
+      {% assign years = site.data.publications.papers | map: 'year' | uniq %}
+      <nav class="archive-years" aria-label="Jump to publication year">
+        {% for year in years %}<a href="#year-{{ year | escape }}">{{ year | escape }}</a>{% endfor %}
+      </nav>
+      {% include publication-list.html papers=site.data.publications.papers heading="h2" year_anchors=true %}
+      <footer class="site-footer">
+        <a class="text-link" href="/#publications"><span aria-hidden="true">←</span> Selected publications</a>
+        <a class="text-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </footer>
+    </main>
   </body>
 </html>

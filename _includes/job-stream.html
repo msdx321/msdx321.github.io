@@ -1,0 +1,20 @@
+<figure class="job-stream">
+  <svg viewBox="0 0 300 132" role="img" aria-labelledby="job-stream-title">
+    <title id="job-stream-title">Example execution timeline. One thread runs callback A, then B. A runs again later. Each invocation is one job of its callback.</title>
+    <text x="0" y="28">Thread</text>
+    <text x="0" y="76">Callback A</text>
+    <text x="0" y="114">Callback B</text>
+    <path class="trace-axis" d="M92 23H297 M92 71H297 M92 109H297"/>
+    <path class="trace-guides" d="M103 32V65 M188 32V103 M225 32V103 M247 32V65 M281 32V65"/>
+    <g class="thread-runs">
+      <rect x="103" y="15" width="122" height="16" rx="2"/>
+      <rect x="247" y="15" width="34" height="16" rx="2"/>
+    </g>
+    <g class="callback-runs">
+      <rect x="103" y="63" width="85" height="16" rx="2"/>
+      <rect x="247" y="63" width="34" height="16" rx="2"/>
+      <rect x="188" y="101" width="37" height="16" rx="2"/>
+    </g>
+  </svg>
+  <figcaption>The thread runs continuously from A into B. Tracing the callbacks reveals two distinct jobs in that interval.</figcaption>
+</figure>

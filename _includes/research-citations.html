@@ -1,0 +1,10 @@
+{% if include.citations.size > 0 %}
+<ul class="research-citations" aria-label="Related papers">
+  {% for name in include.citations %}
+    {% assign paper = site.data.publications.papers | where: 'cite_as', name | first %}
+    {% if paper %}
+    <li><a href="{{ paper.pdf | default: paper.ieee | default: paper.scholar | escape }}" title="{{ paper.title | escape }}">{{ paper.cite_as | escape }}</a> <span>({{ paper.venue | remove_first: 'IEEE ' | escape }} {{ paper.year | escape }})</span></li>
+    {% endif %}
+  {% endfor %}
+</ul>
+{% endif %}

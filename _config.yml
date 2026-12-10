@@ -1,6 +1,6 @@
 title: Bite Ye | Real-Time Systems Researcher
-description: Bite Ye is a PhD researcher at MPI-SWS working on real-time and embedded systems, Linux, and predictable performance.
-social_description: Research on predictable performance for real-time and embedded systems.
+description: Bite Ye is a PhD student at MPI-SWS studying real-time systems and how to extract task models from Linux traces.
+social_description: Bite Ye’s research on real-time systems, Linux tracing, and task model extraction.
 url: https://msdx321.github.io
 
 markdown: kramdown

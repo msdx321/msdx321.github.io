@@ -21,36 +21,44 @@ photo:
 
 hero:
   eyebrow: Real-time and embedded systems
-  title: Making complex systems predictable
-  # Follows "I am Bite (/ˈbiː.tə/) Ye (/jɛ⁵¹/)." Markdown links are allowed.
+  title: Hi, I’m Bite Ye.
   intro: >-
     You can call me Bite, though I don’t bite.
-    I am a PhD student at [MPI-SWS](https://www.mpi-sws.org/) advised by
+    I’m a PhD student at [MPI-SWS](https://www.mpi-sws.org/), advised by
     [Björn B. Brandenburg](https://people.mpi-sws.org/~bbb/).
-    I study how Linux systems can deliver reliable performance for
-    time-critical workloads.
+    I work on [LiME](#research), a tool that traces real-time software on
+    Linux and extracts task timing models from those traces.
 
 about:
   eyebrow: About
-  title: Research in real systems
+  title: About me
   # Markdown. Separate paragraphs with a blank line.
   body: |
-    My work sits at the intersection of operating systems, real-time
-    computing, and performance analysis. I am interested in extracting
-    useful models from complex software and using them to make timing
-    behavior easier to understand and control.
-
-    Before joining MPI-SWS, I earned my bachelor's and master's degrees
+    I earned my bachelor’s degree in 2021 and my master’s degree in 2023
     from [George Washington University](https://www.gwu.edu/), where I
-    worked with [Gabriel Parmer](https://www2.seas.gwu.edu/~gparmer/).
-    I also worked on platform performance at [XPeng](https://en.xiaopeng.com/).
+    worked with [Gabriel Parmer](https://www2.seas.gwu.edu/~gparmer/) on
+    the Composite microkernel. Before starting my PhD, I worked on
+    [XPeng](https://en.xiaopeng.com/)’s platform performance team.
+
+    Linux is the system I know best. I’ve worked with ROS 2, and I know
+    the basics of QNX.
+
+  interests:
+    title: Outside work
+    overview: I got into PC hardware through gaming. I enjoy overclocking CPUs and GPUs and figuring out how games put a frame on screen.
+    detail_label: More on games and hardware
+    body: |
+      Sometimes I write mods for the games I play. That’s also how I got curious about ReShade add-ons, GPU computing with CUDA, and how DLSS reconstructs an image.
+
+      I follow new developments in CPU architecture, memory, and storage. In the past, I’ve spent time exploring Android internals and reverse engineering.
   highlights:
-    - label: Current
+    - label: Current · 2024–present
+      current: true
       title: MPI-SWS
       detail: PhD Student
-    - label: Industry
+    - label: Industry · 2023–2024
       title: XPeng
       detail: Platform Performance
     - label: Education
       title: GWU
-      detail: B.S. & M.S.
+      detail: B.S. 2021 · M.S. 2023

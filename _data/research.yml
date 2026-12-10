@@ -1,12 +1,30 @@
 eyebrow: Research
 title: What I work on
 
-items:
-  - title: Real-time systems
-    description: Linux kernel tracing, eBPF instrumentation, and OS support for predictable behavior across embedded and edge platforms.
+featured:
+  title: Modeling real-time tasks with LiME
+  overview: |
+    We extract arrival, execution, and suspension models from Linux traces. These describe when jobs arrive, how much CPU time they need, and how long they can spend waiting. For tasks that share a thread, our framework-agnostic method automatically discovers the tasks and traces their invocations so we can model each task’s arrivals separately.
+  detail_label: How we extract the models
+  figure: job-stream.html
+  citations: [LiME, Framework-Agnostic Model Inference]
+  body: |
+    In our first LiME paper, we treated each real-time thread we traced as one task. We used recurring kernel events as job separators to reconstruct its stream of jobs, then extracted timing models from those observations.
 
-  - title: Model inference
-    description: Extracting arrival, execution, and structural task models directly from runtime traces of complex software.
+    Our work on tasks that share a thread uses call stack samples to discover likely task entry points automatically, then traces calls and returns. In a ROS 2 executor, for example, each invocation of a callback is one job. We can see when it runs, but it may have been ready earlier. Our arrival models account for that uncertainty.
 
+topics:
   - title: Timing guarantees
-    description: Bounding tail timing and deadline-failure probabilities on commodity hardware through sampling and verified analysis.
+    citations: [From Estimates to Guarantees, CABS]
+    body: |
+      In *From Estimates to Guarantees*, we used a mechanized proof in Rocq to show how response-time bounds depend on execution-time overruns on commodity hardware. CABS uses probabilistic analysis of backlog samples to bound the chance that a periodic task misses several deadlines in a row.
+
+  - title: Real-time edge computing
+    citations: [Edge-RT]
+    body: |
+      In Edge-RT, we studied how an edge server can schedule work by each request’s deadline. The deadline follows the request through its processing stages, while the server keeps different tenants’ computations isolated.
+
+  - title: Least privilege in embedded systems
+    citations: [Practical Principle of Least Privilege]
+    body: |
+      With Patina, we studied how to provide services such as timers and communication channels while giving each component only the permissions it needs. We compared the security and performance tradeoffs of implementations on Composite and seL4.

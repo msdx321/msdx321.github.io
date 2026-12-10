@@ -1,25 +1,30 @@
 eyebrow: Publications
-title: What I wrote
+title: Publications
 
 # Newest first. To add a paper, copy a block and edit it.
-#   venue:   shown with the year, e.g. "IEEE RTSS" + 2026
+# Mark the two featured LiME papers as selected for the homepage.
+#   venue:   conference name, e.g. "IEEE RTSS"
 #   authors: your name is highlighted automatically
 #   status:  optional, e.g. "To appear"
 #   pdf / ieee / scholar: optional links; leave out the ones you don't have
 papers:
   - title: "From Estimates to Guarantees: Verified Exceedance Analysis on Commodity Hardware"
+    cite_as: From Estimates to Guarantees
     authors: "Kimaya Bedarkar, Bite Ye, Deepak Garg, Derek Dreyer, and Björn B. Brandenburg"
     venue: IEEE RTSS
     year: 2026
-    status: To appear
+    pdf: https://people.mpi-sws.org/~bbb/papers/pdf/rtss26-re.pdf
 
   - title: "CABS: Bounding the Consecutive Deadline-Failure Probability of Periodic Tasks via Backlog Sampling"
+    cite_as: CABS
     authors: "Oleksandr Marmaliuk, Mario Günzel, Bite Ye, Filip Marković, and Björn B. Brandenburg"
     venue: IEEE RTSS
     year: 2026
-    status: To appear
+    pdf: https://people.mpi-sws.org/~bbb/papers/pdf/rtss26-cabs.pdf
 
   - title: "Framework-Agnostic Model Inference for Intra-Thread Real-Time Tasks"
+    cite_as: Framework-Agnostic Model Inference
+    selected: true
     authors: "Bite Ye, Filip Marković, and Björn B. Brandenburg"
     venue: IEEE RTAS
     year: 2026
@@ -28,6 +33,8 @@ papers:
     scholar: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ojhhoaIAAAAJ&citation_for_view=ojhhoaIAAAAJ:9yKSN-GCB0IC
 
   - title: "LiME: The Linux Real-Time Task Model Extractor"
+    cite_as: LiME
+    selected: true
     authors: "Björn B. Brandenburg, Cédric Courtaud, Filip Marković, and Bite Ye"
     venue: IEEE RTAS
     year: 2025
@@ -36,6 +43,7 @@ papers:
     scholar: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ojhhoaIAAAAJ&citation_for_view=ojhhoaIAAAAJ:d1gkVwhDpl0C
 
   - title: "Edge-RT: OS Support for Controlled Latency in the Multi-Tenant, Real-Time Edge"
+    cite_as: Edge-RT
     authors: "Wenyuan Shao, Bite Ye, Huachuan Wang, Gabriel Parmer, and Yuxin Ren"
     venue: IEEE RTSS
     year: 2022
@@ -44,6 +52,7 @@ papers:
     scholar: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ojhhoaIAAAAJ&citation_for_view=ojhhoaIAAAAJ:u-x6o8ySG0sC
 
   - title: "Practical Principle of Least Privilege for Secure Embedded Systems"
+    cite_as: Practical Principle of Least Privilege
     authors: "Samuel Jero, Juliana Furgala, Runyu Pan, Phani Kishore Gadepalli, Alexandra Clifford, Bite Ye, Roger Khazan, Bryan C. Ward, Gabriel Parmer, and Richard Skowyra"
     venue: IEEE RTAS
     year: 2021
