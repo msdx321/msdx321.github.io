@@ -1,11 +1,12 @@
 const nameAudio = document.querySelector(".phonetic audio");
-document.querySelectorAll(".phonetic a").forEach((link) => {
-  link.addEventListener("click", (event) => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    nameAudio.src = link.href;
+const audioStatus = document.querySelector(".phonetic [role=status]");
+document.querySelectorAll(".phonetic button").forEach((button) => {
+  button.disabled = false;
+  button.addEventListener("click", () => {
+    audioStatus.textContent = "";
+    nameAudio.src = button.dataset.audio;
     nameAudio.play().catch((error) => {
-      if (error.name !== "AbortError") location.assign(link.href);
+      if (error.name !== "AbortError") audioStatus.textContent = "Couldn’t play the audio. Try again.";
     });
   });
 });

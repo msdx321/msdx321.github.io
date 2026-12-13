@@ -86,6 +86,7 @@ a:hover {
 }
 
 a:focus-visible,
+.phonetic button:focus-visible,
 .detail-fold summary:focus-visible {
   outline: 2px solid var(--brand);
   outline-offset: 3px;
@@ -422,17 +423,30 @@ h3 {
   font-size: 0.9rem;
 }
 
-.phonetic a {
+.phonetic button {
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
   min-height: 1.5rem;
-  text-decoration: none;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
   white-space: nowrap;
 }
 
+.phonetic button:enabled {
+  cursor: pointer;
+}
+
+.phonetic button:enabled:hover,
 .phonetic .icon {
   color: var(--exec);
+}
+
+.phonetic button:disabled .icon {
+  visibility: hidden;
 }
 
 .hero-intro a,
@@ -1119,7 +1133,7 @@ h3 {
 /* Responsive */
 
 @media (pointer: coarse) {
-  .phonetic a,
+  .phonetic button,
   .detail-fold summary {
     min-height: 2.75rem;
   }
