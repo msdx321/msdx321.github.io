@@ -1,3 +1,15 @@
+const nameAudio = document.querySelector(".phonetic audio");
+document.querySelectorAll(".phonetic a").forEach((link) => {
+  link.addEventListener("click", (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    nameAudio.src = link.href;
+    nameAudio.play().catch((error) => {
+      if (error.name !== "AbortError") location.assign(link.href);
+    });
+  });
+});
+
 const navLinks = Array.from(document.querySelectorAll(".rail-nav a"));
 const navSections = navLinks
   .map((link) => document.querySelector(link.getAttribute("href")))

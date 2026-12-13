@@ -1,9 +1,13 @@
 name: Bite Ye
-first_name: Bite
-last_name: Ye
 pronunciation:
-  first_name: /ˈbiː.tə/
-  last_name: /jɛ⁵¹/
+  - name: Bite
+    chinese: 比特
+    ipa: /pi²¹ tʰɤ⁵¹/
+    audio: /audio/bite.mp3
+  - name: Ye
+    chinese: 叶
+    ipa: /jɛ⁵¹/
+    audio: /audio/ye.mp3
 
 role: PhD Student
 affiliation: MPI-SWS
@@ -23,7 +27,7 @@ hero:
   eyebrow: Real-time and embedded systems
   title: Hi, I’m Bite Ye.
   intro: >-
-    You can call me Bite, though I don’t bite.
+    You can pronounce my first name like the English word “bite.” I don’t bite, though.
     I’m a PhD student at [MPI-SWS](https://www.mpi-sws.org/), advised by
     [Björn B. Brandenburg](https://people.mpi-sws.org/~bbb/).
     I work on [LiME](#research), a tool that traces real-time software on

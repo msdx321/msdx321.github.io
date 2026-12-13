@@ -413,13 +413,26 @@ h3 {
 }
 
 .phonetic {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 0.6rem;
   margin: 0.6rem 0 1.2rem;
   color: var(--muted);
   font-size: 0.9rem;
 }
 
-.phonetic span {
-  margin-inline: 0.25rem;
+.phonetic a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 1.5rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.phonetic .icon {
+  color: var(--exec);
 }
 
 .hero-intro a,
@@ -1106,6 +1119,7 @@ h3 {
 /* Responsive */
 
 @media (pointer: coarse) {
+  .phonetic a,
   .detail-fold summary {
     min-height: 2.75rem;
   }

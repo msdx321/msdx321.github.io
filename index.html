@@ -87,9 +87,14 @@
           <p class="hero-kicker">{{ profile.hero.eyebrow | escape }}</p>
           <h1 id="hero-title">{{ profile.hero.title | escape }}</h1>
           <p class="phonetic">
-            {{ profile.first_name | escape }} {{ profile.pronunciation.first_name | escape }}
-            <span aria-hidden="true">·</span>
-            {{ profile.last_name | escape }} {{ profile.pronunciation.last_name | escape }}
+            {% for part in profile.pronunciation %}
+            {% unless forloop.first %}<span aria-hidden="true">·</span>{% endunless %}
+            <a href="{{ part.audio }}" aria-label="Hear {{ part.name | escape }} ({{ part.chinese | escape }}) in Mandarin" title="Listen in Mandarin">
+              {{ part.name | escape }} <span lang="zh-CN">{{ part.chinese | escape }}</span> {{ part.ipa | escape }}
+              <svg class="icon" aria-hidden="true"><use href="#icon-speaker"></use></svg>
+            </a>
+            {% endfor %}
+            <audio preload="none"></audio>
           </p>
           <div class="hero-intro">{{ profile.hero.intro | markdownify }}</div>
           <div class="hero-actions">
