@@ -294,8 +294,8 @@ h3 {
 }
 
 .portrait-frame {
+  display: block;
   width: 100%;
-  margin: 0;
   aspect-ratio: 4 / 4.65;
   overflow: hidden;
   border: 1px solid var(--line);

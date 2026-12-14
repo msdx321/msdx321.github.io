@@ -49,9 +49,10 @@
     <div class="page-shell" id="top">
       <aside class="profile-rail" aria-label="Profile">
         <div class="profile-header">
-          <figure class="portrait-frame">
+          <picture class="portrait-frame">
+            <source type="image/webp" srcset="{{ profile.photo.webp }}" sizes="(max-width: 640px) 5.5rem, (max-width: 920px) 6.5rem, 14rem">
             <img class="portrait" src="{{ profile.photo.src }}" width="{{ profile.photo.width }}" height="{{ profile.photo.height }}" alt="Portrait of {{ profile.name | escape }}" fetchpriority="high">
-          </figure>
+          </picture>
           <div class="profile-identity">
             <p class="profile-name">{{ profile.name | escape }}</p>
             <p class="profile-role">{{ profile.role | escape }} <span aria-hidden="true">·</span> <a href="{{ profile.affiliation_url }}">{{ profile.affiliation | escape }}</a></p>
