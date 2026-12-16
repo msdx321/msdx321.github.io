@@ -8,7 +8,7 @@
     <div class="publication-year">{{ paper.year }}</div>
     {%- endif %}
     {%- assign previous_year = paper.year %}
-    <div class="publication-body">
+    <div class="publication-body" id="paper-{{ paper.cite_as | slugify }}">
       <span class="publication-venue">{{ paper.venue | escape }}
         {%- if paper.status %} <span class="publication-status">· {{ paper.status | escape }}</span>{% endif -%}
       </span>

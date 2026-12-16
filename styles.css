@@ -977,6 +977,12 @@ h3 {
   font-size: clamp(2rem, 5vw, 2.85rem);
 }
 
+.archive-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
 .archive-years {
   display: flex;
   flex-wrap: wrap;
@@ -999,7 +1005,8 @@ h3 {
   background: var(--exec-fill);
 }
 
-.publication-archive .publication[id] {
+.publication-archive .publication[id],
+.publication-archive .publication-body {
   scroll-margin-top: 1.5rem;
 }
 
@@ -1163,6 +1170,7 @@ h3 {
   }
 
   .publication-links a,
+  .archive-links a,
   .archive-years a {
     min-height: 2.25rem;
   }

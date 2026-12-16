@@ -1,0 +1,21 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Publications by {{ site.data.profile.name | xml_escape }}</title>
+    <link>{{ site.url }}/publications/</link>
+    <description>New research papers by {{ site.data.profile.name | xml_escape }} and coauthors.</description>
+    <language>en</language>
+    <atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml"/>
+    {%- for paper in site.data.publications.papers %}
+    {%- capture permalink %}{{ site.url }}/publications/#paper-{{ paper.cite_as | slugify }}{% endcapture %}
+    <item>
+      <title>{{ paper.title | xml_escape }}</title>
+      <link>{{ paper.pdf | default: paper.ieee | default: paper.scholar | default: permalink | xml_escape }}</link>
+      <guid>{{ permalink | xml_escape }}</guid>
+      <description>{{ paper.venue | xml_escape }} {{ paper.year }} — {{ paper.authors | xml_escape }}</description>
+    </item>
+    {%- endfor %}
+  </channel>
+</rss>

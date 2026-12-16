@@ -7,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f4f8fc">
     <link rel="canonical" href="{{ site.url }}/publications/">
+    <link rel="alternate" type="application/rss+xml" title="Publications by {{ site.data.profile.name | escape }}" href="/feed.xml">
     <link rel="icon" href="/images/favicon.ico" sizes="any">
     {% include styles.html %}
     <title>Publications | {{ site.data.profile.name | escape }}</title>
@@ -16,7 +17,16 @@
       <a class="text-link" href="/"><span aria-hidden="true">←</span> {{ site.data.profile.name | escape }}</a>
       <header class="archive-header section-header-row">
         <h1>{{ site.data.publications.title | escape }}</h1>
-        <a class="text-link" href="{{ site.data.profile.scholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a>
+        <div class="archive-links">
+          <a class="text-link" href="{{ site.data.profile.scholar | escape }}">Google Scholar <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="/feed.xml" aria-label="RSS feed for publications">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="5" cy="19" r="2" fill="currentColor"/>
+              <path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+            RSS
+          </a>
+        </div>
       </header>
       {% assign years = site.data.publications.papers | map: 'year' | uniq %}
       <nav class="archive-years" aria-label="Jump to publication year">

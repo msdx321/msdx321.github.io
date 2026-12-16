@@ -3,6 +3,7 @@ title: Publications
 
 # Newest first. To add a paper, copy a block and edit it.
 # Mark the two featured LiME papers as selected for the homepage.
+#   cite_as: keep unique and stable for research citations and RSS item IDs
 #   venue:   conference name, e.g. "IEEE RTSS"
 #   authors: your name is highlighted automatically
 #   status:  optional, e.g. "To appear"
