@@ -14,6 +14,7 @@ papers:
     venue: IEEE RTSS
     year: 2026
     pdf: https://people.mpi-sws.org/~bbb/papers/pdf/rtss26-re.pdf
+    scholar: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ojhhoaIAAAAJ&citation_for_view=ojhhoaIAAAAJ:qjMakFHDy7sC
 
   - title: "CABS: Bounding the Consecutive Deadline-Failure Probability of Periodic Tasks via Backlog Sampling"
     cite_as: CABS
@@ -21,6 +22,7 @@ papers:
     venue: IEEE RTSS
     year: 2026
     pdf: https://people.mpi-sws.org/~bbb/papers/pdf/rtss26-cabs.pdf
+    scholar: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ojhhoaIAAAAJ&citation_for_view=ojhhoaIAAAAJ:2osOgNQ5qMEC
 
   - title: "Framework-Agnostic Model Inference for Intra-Thread Real-Time Tasks"
     cite_as: Framework-Agnostic Model Inference
